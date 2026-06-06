@@ -1,0 +1,11 @@
+flask>=3.0
+flask-cors>=4.0
+demucs>=4.0
+librosa>=0.10
+torch>=2.0
+torchaudio>=2.0
+soundfile>=0.12
+numpy<2.0
+pretty_midi>=0.2.9
+scipy>=1.10
+scikit-learn>=1.3
